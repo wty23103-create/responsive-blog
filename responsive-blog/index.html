@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 移动端视口适配 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>响应式个人博客</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 头部区域 -->
+    <header class="blog-header">
+        <h1>我的个人博客</h1>
+        <button id="themeBtn">切换暗黑模式</button>
+    </header>
+
+    <!-- 导航与分类标签 -->
+    <nav class="blog-nav">
+        <div class="nav-menu">首页 | 关于我 | 归档</div>
+        <div class="category-box">
+            <span class="category-item active" data-cate="all">全部</span>
+            <span class="category-item" data-cate="tech">技术笔记</span>
+            <span class="category-item" data-cate="life">生活随笔</span>
+            <span class="category-item" data-cate="study">学习总结</span>
+        </div>
+    </nav>
+
+    <!-- 主体内容 -->
+    <main class="blog-main">
+        <article class="article-list"></article>
+        <aside class="blog-aside">
+            <div class="aside-card">
+                <h3>博主简介</h3>
+                <p>计算机专业学生，热爱前端开发、分享学习心得。</p>
+            </div>
+            <div class="aside-card">
+                <h3>热门分类</h3>
+                <p>技术笔记 > 生活随笔 > 学习总结</p>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 评论区 -->
+    <section class="comment-box">
+        <h3>评论区</h3>
+        <form id="commentForm">
+            <textarea id="commentInput" placeholder="请输入评论内容，禁止空内容提交"></textarea>
+            <span class="tip-text"></span>
+            <button type="submit" class="submit-btn">提交评论</button>
+        </form>
+        <div class="comment-list"></div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="blog-footer">
+        <p>© 2026 王天一 个人博客 版权所有</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
